@@ -145,3 +145,20 @@ li a:hover:not(.active) {
         width: 250px;
     }
 }
+
+#projectList {
+    padding-left: 1.4em;
+    margin-top: 0;
+}
+
+#projectList li {
+    margin-bottom: 10px;
+}
+
+.meta {
+    color: #9aa0a6;
+}
+
+#earlyWork {
+    color: #9aa0a6;
+}

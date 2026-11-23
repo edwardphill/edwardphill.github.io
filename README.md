@@ -1,11 +1,12 @@
 # My Github Portfolio
 - [My Portfolio](https://edwardphill.github.io/)
 
-## Project Overview
-![GIF of portfolio](https://media.giphy.com/media/ZeRPnX0VgE7wtpCgaq/giphy.gif)
+## Updating projects
+Every project lives in `assets/js/projects.js`. To add one, copy a `{ ... }` block,
+paste it where you want it (top shows first), edit the text, and push. To hide one
+without deleting it, add `hidden: true`. Older repos go in `EARLY_WORK` at the bottom.
 
 ## Technology Used
 - HTML
-- CSS 
-- Bootstrap
-- JavaScript
+- CSS
+- JavaScript (jQuery)
