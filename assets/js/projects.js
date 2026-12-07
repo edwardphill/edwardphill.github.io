@@ -20,7 +20,7 @@ const PROJECTS = [
     name: "nashville anglers club / fly ai",
     year: 2026,
     tools: "claude code, vercel, supabase",
-    url: "https://angler-club.vercel.app/",
+    url: "https://www.flyfisher.ai/",
     desc: "fishing and hunting trip calendars for a club in any city. no login — post a trip, rsvp, trip reports. tabs for an ai trip planner (\"elk or caney tomorrow?\"), tennessee and georgia trout stocking maps, the fly picker, and the trout species map.",
   },
   {
