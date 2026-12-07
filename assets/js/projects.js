@@ -41,7 +41,7 @@ const PROJECTS = [
     name: "indy wreck finder",
     year: 2026,
     tools: "claude code, vercel, supabase",
-    url: "https://github.com/edwardphill/indy",
+    url: "https://indy-six.vercel.app/",
     desc: "where the gold went down. 109,000+ wreck records (uk hydrographic office + noaa) on a seabed chart, 35 treasure leads, and a working-notes page for every wreck. part of indy, a modern indiana jones project that also uses lidar to find historic sites in tennessee.",
   },
   {
