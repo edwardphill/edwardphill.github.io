@@ -84,7 +84,7 @@ const PROJECTS = [
     name: "roadkill",
     year: 2026,
     tools: "claude code, next.js, supabase, vercel",
-    url: "https://github.com/edwardphill/roadkill",
+    url: "https://roadkill-theta.vercel.app/",
     desc: "log roadkill, check whether you can legally salvage it in your state, and claim the pickup. builds a geotagged dataset of wildlife-vehicle collisions.",
   },
   {
