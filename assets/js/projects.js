@@ -62,7 +62,7 @@ const PROJECTS = [
     name: "trout stocking map",
     year: 2026,
     tools: "claude code, vercel, supabase",
-    url: "https://github.com/edwardphill/trout-stocker",
+    url: "https://www.flyfisher.ai/",
     desc: "every stocked trout water in tennessee and georgia on one map, no sign-in. twra's schedule plus georgia's weekly report, read daily by claude.",
   },
   {
