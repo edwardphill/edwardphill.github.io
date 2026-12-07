@@ -91,7 +91,7 @@ const PROJECTS = [
     name: "trout species map",
     year: 2026,
     tools: "claude code",
-    url: "https://angler-club.vercel.app/trout",
+    url: "https://www.flyfisher.ai/trout",
     desc: "a global life list for trout. 115 species and subspecies on a clickable world chart — log a catch and the range fills in. lives inside the anglers club.",
   },
   {
