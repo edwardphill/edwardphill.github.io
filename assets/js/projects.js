@@ -34,7 +34,7 @@ const PROJECTS = [
     name: "nina",
     year: 2026,
     tools: "claude code, vercel",
-    url: "https://ninainterior.com",
+    url: "https://www.ninainterior.com/",
     desc: "shazam for rooms. screenshot a room from instagram and identify the exact pieces in it — not dupes. built for designers and dealers.",
   },
   {
